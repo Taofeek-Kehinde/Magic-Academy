@@ -1,0 +1,1 @@
+var _gameDisplayName="Magic Academy";var _domain="acer";try{var _gameDescription="Investigate and uncover the secrets of Arwindale in Magic Academy!"}catch(e){var _gameDescription=""};
